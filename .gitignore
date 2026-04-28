@@ -1,0 +1,29 @@
+# Cloned VGGT upstream (re-clone with `git clone https://github.com/facebookresearch/vggt.git vggt_repo`)
+vggt_repo/
+
+# Generated outputs
+output/
+output_video/
+output_box_hybrid/
+tmp_vggt_*/
+video_frames/
+images_upright/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large local artifacts
+*.mp4
+*.mov
+*.zip
